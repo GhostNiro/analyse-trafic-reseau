@@ -15,7 +15,7 @@ J'ai capturé chacune de ces étapes avec **Wireshark**, mesuré leur durée, pu
 
 ## Schéma
 
-![Trajet d'une page web](schemas/01-trajet-page-web.png)
+![Trajet d'une page web](schema/01-trajet-page-web.png)
 
 *Mesures réelles issues de mes captures. Le fichier modifiable est `schemas/01-trajet-page-web.drawio`.*
 
